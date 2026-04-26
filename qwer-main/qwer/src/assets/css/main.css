@@ -1,0 +1,56 @@
+header {
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+    background-color: #c71818 ;
+    color: rgb(0, 0, 0) !important;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    /* font-style: ; */
+    font-size: 35px !important;
+    margin: 0;
+    font-size: 24px;
+}
+
+.card{
+    height: 600px !important;
+}
+.card-title{
+    font-size: 50px;
+}
+/* .btn btn-dark card-button{
+
+} */
+nav a {
+    font-size: 19px !important;
+    margin-left: 50px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+main {
+    min-height: 100dvh;
+}
+
+nav a:hover {
+    color: #d5d5d5;
+}
+
+footer {
+    background-color: #c71818;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px 20px;
+    margin-top: auto; 
+    box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+}
+
+
